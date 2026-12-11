@@ -1,0 +1,29 @@
+
+    PYTHON DATA STRUCTURES
+
+    Lists:
+    Lists are ordered, mutable collections.
+    Example:
+    numbers = [10, 20, 30]
+    numbers.append(40)
+
+    Tuples:
+    Tuples are ordered, immutable collections.
+    Example:
+    coordinates = (10, 20)
+
+    Sets:
+    Sets store unique elements.
+    Example:
+    values = {1, 2, 3, 3}
+    Result: {1, 2, 3}
+
+    Dictionaries:
+    Dictionaries store data in key-value pairs.
+    Example:
+    student = {"name": "John", "age": 20}
+    print(student["name"])
+
+    Lists can contain duplicate values, whereas sets cannot.
+    Dictionaries provide fast key-based access to values.
+    

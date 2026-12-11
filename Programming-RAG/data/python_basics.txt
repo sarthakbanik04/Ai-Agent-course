@@ -1,0 +1,25 @@
+
+    PYTHON FUNDAMENTALS
+
+    Python is a high-level, interpreted programming language.
+    It is widely used in web development, automation, artificial intelligence
+    and data science.
+
+    Variables:
+    Variables are used to store data.
+
+    Example:
+    name = "Sarthak"
+    age = 19
+
+    Data Types:
+    int - Integer values
+    float - Decimal values
+    str - String values
+    bool - Boolean values
+
+    Type Conversion:
+    int("10") converts a string into an integer.
+    float("10.5") converts a string into a float.
+    str(100) converts an integer into a string.
+    

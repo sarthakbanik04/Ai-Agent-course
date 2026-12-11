@@ -1,0 +1,33 @@
+
+    PYTHON FUNCTIONS AND RECURSION
+
+    Functions:
+    Functions are reusable blocks of code.
+
+    Example:
+    def add(a, b):
+        return a + b
+
+    print(add(5, 10))
+
+    Parameters:
+    Parameters are variables defined in a function declaration.
+
+    Arguments:
+    Arguments are actual values passed to a function.
+
+    Recursion:
+    Recursion occurs when a function calls itself.
+
+    Example:
+    def factorial(n):
+        if n == 0:
+            return 1
+        return n * factorial(n - 1)
+
+    Lambda Functions:
+    Lambda functions are small anonymous functions.
+
+    Example:
+    square = lambda x: x * x
+    

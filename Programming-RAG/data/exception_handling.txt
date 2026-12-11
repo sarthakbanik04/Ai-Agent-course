@@ -1,0 +1,29 @@
+
+    PYTHON EXCEPTION HANDLING
+
+    Exception handling is used to handle runtime errors
+    without abruptly terminating a program.
+
+    Try and Except:
+    The try block contains code that may generate an exception.
+    The except block handles the exception.
+
+    Example:
+    try:
+        result = 10 / 0
+    except ZeroDivisionError:
+        print("Cannot divide by zero")
+
+    Finally:
+    The finally block executes whether an exception occurs or not.
+
+    Else:
+    The else block executes when no exception occurs.
+
+    Common Exceptions:
+    ZeroDivisionError - Division by zero.
+    ValueError - Invalid value.
+    TypeError - Invalid operation between incompatible types.
+    IndexError - Invalid sequence index.
+    KeyError - Missing dictionary key.
+    

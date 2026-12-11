@@ -1,0 +1,31 @@
+
+    PYTHON FILE HANDLING
+
+    File handling allows programs to read and write files.
+
+    Opening a File:
+    file = open("sample.txt", "r")
+
+    File Modes:
+    r - Read mode.
+    w - Write mode.
+    a - Append mode.
+    x - Create mode.
+
+    Reading a File:
+    content = file.read()
+
+    Writing to a File:
+    file = open("sample.txt", "w")
+    file.write("Hello Python")
+    file.close()
+
+    Using With:
+    The with statement automatically closes a file
+    after the operation is completed.
+
+    Example:
+    with open("sample.txt", "r") as file:
+        content = file.read()
+        print(content)
+    
